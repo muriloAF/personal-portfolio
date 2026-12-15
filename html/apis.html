@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de APIs</title>
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/apis.css">
+</head>
+<body>
+    <session class="clima">
+        <div class="container">
+            <div class="form">
+                    <div class="form-container">
+                        <h2>Verifique o clima da sua cidade</h2>
+                        <input type="text" id="cidadeInput" placeholder="Digite o nome da cidade">
+                        <button id="buscarBtn">
+                            Buscar Clima
+                        </button>
+                        <p id="erro_null" class="hide">Digite uma cidade!</p>
+                        <p id="erro_incorrect" class="hide">Não foi possível encontrar dados desta cidade.</p>
+                    </div>    
+            </div>
+            <div id="weather-data" class="hide">
+                <div id="container-data">
+                    <div class="clima-container">
+                        <span >📍</span><span id="cidade">---------</span></div>
+                        <p id="temperatura"><span>--</span>&deg;C</p>
+                    </div>
+                <div id="container-descricao">
+
+                    
+
+                    <div id="condicoes">
+                        <div class="clima-container">
+                            <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Condições do tempo" id="wather-icon">
+                            <p id="description">--</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <p id="humidade">
+                            💧<span>--</span>%
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </session>
+</body>
+<script src="../js/apiConfig.js"></script>
+</html>
